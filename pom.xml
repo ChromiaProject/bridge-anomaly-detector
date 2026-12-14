@@ -7,7 +7,7 @@
     <parent>
         <groupId>com.chromia</groupId>
         <artifactId>chromia-parent</artifactId>
-        <version>0.3.1</version>
+        <version>0.3.2</version>
     </parent>
 
     <groupId>net.postchain.eif</groupId>
@@ -19,7 +19,7 @@
 
     <properties>
         <revision>dev</revision>
-        <postchain.version>3.49.25</postchain.version>
+        <postchain.version>3.49.27</postchain.version>
         <postchain.chromia.version>3.40.3</postchain.chromia.version>
         <postchain.client.version>3.39.7</postchain.client.version>
         <eif.version>0.33.0</eif.version>
@@ -562,7 +562,7 @@
                     <configuration>
                         <allowInsecureRegistries>false</allowInsecureRegistries>
                         <from>
-                            <image>registry.gitlab.com/chromaway/core-tools/chromia-images/java21:1.1.0@sha256:2d354d4963e6351804ffb5f904ad546cd0ad92eb25e8685af90394c6ff6ff50c</image>
+                            <image>registry.gitlab.com/chromaway/core-tools/chromia-images/java21:1.1.2@sha256:7d8ca4885ebba339b43f509572fa233b6d97481b71b8dcca4683481a7704b110</image>
                         </from>
                         <to>
                             <image>${image.name}</image>

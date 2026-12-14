@@ -1,4 +1,4 @@
-image: registry.gitlab.com/chromaway/core-tools/chromia-images/maven-docker-java21:1.1.0@sha256:0f565b1c00bffec94c4d4f44ab44c835c5307fea693417836811b857e72db6a9
+image: registry.gitlab.com/chromaway/core-tools/chromia-images/maven-docker-java21:1.1.4@sha256:99fc2626420aa47b91182510e8d0f6a8d52b681490cb65a42ffb904c7867b960
 
 include:
   - project: "chromaway/core-infra/gitlab-automation"
